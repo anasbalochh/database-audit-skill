@@ -1,0 +1,14 @@
+{
+  "name": "database-audit-skill",
+  "description": "Database audit skill for coding agents",
+  "owner": {
+    "name": "Muhammad Anas"
+  },
+  "plugins": [
+    {
+      "name": "database-audit",
+      "source": "./",
+      "description": "Audit PostgreSQL schemas, migrations, row level security and queries"
+    }
+  ]
+}

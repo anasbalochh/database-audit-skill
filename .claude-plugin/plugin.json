@@ -1,0 +1,7 @@
+{
+  "name": "database-audit",
+  "description": "Audit PostgreSQL schemas, migrations, row level security and queries",
+  "version": "1.0.0",
+  "author": { "name": "Muhammad Anas" },
+  "license": "MIT"
+}
